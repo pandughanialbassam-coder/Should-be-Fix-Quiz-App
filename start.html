@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/start.css')}}">
+    <title>Quiz - Start Page</title>
+</head>
+<body>
+    <div class="page-wrapper"> <!-- Halaman secara keseluruhan-->
+        <!-- Untuk box dari quiz -->
+        <div class="quiz-card">
+            <h2>Hai!, Pilih Kuis</h2>
+            <form action="/" method="post" class="quiz-form" >
+                <!-- Pilihan quiz  -->
+                <label>Pilihan Mapel</label>
+                <select name="quiz">
+                    {% for id, name in quiz_list %} <!-- Jinja Feature -->
+                    <option value="{{ id }}">{{name}}</option>
+                    {% endfor %}
+                </select>
+                <!-- Tombol Submit -->
+
+                <input 
+                    type = "submit" 
+                    value = "Mulai lah masa engga"
+                    class="start-button"
+                >
+            </form>
+        </div>
+    </div>
+</body>
+</html>

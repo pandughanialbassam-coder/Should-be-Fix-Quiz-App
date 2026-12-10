@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/start.css')}}">
+  <title>Quiz - Result Page</title>
+</head>
+<body>
+  <div class="page-wrapper">
+    <div class="result-card">   
+      <h1 class="result-title">Widiihh</h1>
+      <div>
+          <h2 class="score">{{ right }} Jawaban Benar.</h2>
+          <p class="total">Total Jawaban {{ total }}</p>
+      </div>
+      <a 
+          href= "{{ url_for('index') }}"
+          class="play-button"    
+      > Coba Lagi</a>
+    </div>
+  </div>
+</body>
+</html>

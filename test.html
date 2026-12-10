@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/start.css')}}">
+    <title>Quiz - Test Page </title>
+</head>
+<body>
+    <div class = "page-wrapper">
+        <div class="test-card">
+            <!-- Question Start -->
+            {% if question %}
+                <h1 class="question-title">{{ question }}</h1>
+            {% endif %}
+            <!-- Question End -->
+            <!-- Option Start -->
+            <form action="test" method="post" class="quiz-form">
+                <!-- simpan id question, tapi jangan tampilkan -->
+                <input type="hidden" name="q_id" value="{{quest_id}}">
+                <div class="answer-list">
+                    <!-- multiple choice -->
+                    {% for answer in answers_list %}
+                    <label class="answer-option">
+                        <input 
+                            type="radio" 
+                            name="ans_text" 
+                            value="{{ answer }}"
+                            required
+                        >
+                        {{ answer }}
+                    </label>
+                    {% endfor %}
+                </div>
+
+                <!-- Tombol -->
+               <input 
+                    type ="submit" 
+                    value="Lanjuutt"
+                    class="submit-button"
+                >
+            </form>
+            <!-- Option End -->
+        </div>
+    </div>      
+</body>
+</html>

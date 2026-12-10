@@ -1,0 +1,63 @@
+/* Daftar Class */
+/* 
+1. page-wrapper
+2. result-card
+3. result-title
+4. score
+5. total
+6. play-button
+*/
+
+body {
+    background-color: burlywood;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.page-wrapper{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.result-card{
+    background-color: brown;
+    width: 400px;
+    text-align: center;
+    padding: 32px;
+    border-radius: 16px;
+}
+
+.result-title{
+    color: rgb(255, 255, 255);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.score{
+    color: chartreuse;
+    font-size: 36px;
+    margin-bottom: 24px;
+}
+
+.total{
+    color: darkgoldenrod;
+    font-size: 16px;
+    margin-bottom: 24px;
+}
+
+.play-button {
+    display: block;
+    padding: 12px;
+    background-color: rgb(215, 126, 53);
+    color: #eaeaea;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.play-button:hover {
+    background-color: rgb(215, 126, 53)
+}

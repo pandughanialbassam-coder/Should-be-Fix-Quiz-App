@@ -1,0 +1,66 @@
+/* Daftar Class */
+/* 
+1. page-wrapper
+2. quiz-card
+3. question-title
+4. answer-list
+5. answer-option
+6. submit-button
+*/
+
+body {
+    background-color: burlywood;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.page-wrapper{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.test-card{
+    background-color: brown;
+    width: 750px;
+    text-align: center;
+    padding: 32px;
+    border-radius: 16px;
+}
+
+.question-title{
+    color: azure;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+.answer-option {
+    display: block;
+    padding: 16px;
+    margin-bottom: 12px;
+    border: 1px solid rgb(210, 192, 115);
+    border-radius: 8px;
+    background-color: rgb(255, 231, 198);
+    cursor: pointer;
+}
+
+.answer-option:hover {
+    background-color: rgb(195, 163, 119);
+}
+
+.submit-button {
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(155, 56, 20);
+    color: #eaeaea;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.submit-button:hover{
+    background-color: cornflowerblue;
+}
